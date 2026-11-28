@@ -4,7 +4,7 @@ A modern and responsive **Expense Tracker** built with **React + Vite** to help 
 
 ---
 
-## 🚀 Features
+## 🚀 Feature
 
 * ✅ Add Income & Expense Transactions
 * ✅ Edit Existing Transactions
