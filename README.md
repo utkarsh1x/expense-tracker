@@ -1,4 +1,4 @@
-# 💸 Expense Tracker
+# 💸 Expense Tracker.
 
 A modern and responsive **Expense Tracker** built with **React + Vite** to help users manage their income and expenses efficiently. The application features a premium UI with Dark/Light mode, CSV export, transaction management, and persistent local storage
 
